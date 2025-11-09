@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Job Portal</title>
+    <link rel="stylesheet" href="1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" >
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section><i class="fas fa-user-plus fa-3x"></i>
+            <h1>Register</h1>
+            <form id="register-form">
+                <label for="user-type"> <i class="fa-solid fa-user"></i> Register as</label><br>
+                <select id="user-type" name="user-type" required>
+                    <option value="" disabled selected>select your user type</option>
+                    <option value="applicant">Applicant</option>
+                    <option value="company">Company</option>
+                </select>
+                <pre>
+
+                </pre>
+                <label for="username"><i class="fa-solid fa-user"></i> Username:</label>
+                <br>
+                <input type="text" id="username" name="username" required>
+                <br>
+                <label for="email"><i class="fa-regular fa-envelope"></i> Email:</label>
+                <br>
+                <input type="email" id="email" name="email" required>
+                <br>
+                <label for="password"><i class="fa-solid fa-key"></i> Password:</label>
+                <br>
+                <input type="password" id="password" name="password" required>
+                <br>
+                <button onclick="l">Register</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Job Portal. All rights reserved.</p>
+    </footer>
+</body>

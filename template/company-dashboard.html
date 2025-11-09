@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Dashboard - Job Portal</title>
+    <link rel="stylesheet" href="1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" >
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+                 <li><button type="submit" id="logout-button"> logout</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Company Dashboard</h1>
+            <form id="job-posting-form">
+                <label for="job-title">Job Title:</label>
+                <br>
+                <input type="text" id="job-title" name="job-title" size="50" required>
+                <br>
+                <label for="job-description">Job Description:</label>
+                <br>
+                <textarea id="job-description" name="job-description" required></textarea>
+                <br>
+                <label for="job-domain">Job Domain:</label>
+                <br>
+                <input type="text" id="job-domain" name="job-domain" required>
+                <br>
+                <label for="Qualifications">Qualifications:</label>
+                <br>
+                <input type="text" id="Qualifications" name="Qualifications" required>
+                <br>
+                <label for="vacancies">vacancies:</label>
+                <br>
+                <input type="number" min="1" id="vacancies" name="vacancies" required>
+                <br>
+                <button type="submit">Post Job</button>
+                
+            </form>
+            <h2>Posted Jobs</h2>
+            <div id="posted-jobs"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Job Portal. All rights reserved.</p>
+    </footer>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
